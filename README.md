@@ -1,38 +1,83 @@
-# event-management
 
-This template should help get you started developing with Vue 3 in Vite.
+# Scientific Events Management Platform
 
-## Recommended IDE Setup
+## Project Overview
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+A web-based platform designed to facilitate the organization and management of scientific events and improve coordination between event organizers, participants and other stakeholders.
 
-## Recommended Browser Setup
+This project was developed collaboratively as part of a university Web Application Development course in the Bachelor's programme in Computer Science, specializing in Information Technologies, at Abdelhamid Mehri University of Constantine 2.
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## Project Objectives
 
-## Customize configuration
+- Simplify the organization and management of scientific events.
+- Centralize event-related information and activities.
+- Facilitate coordination between different stakeholders.
+- Provide a user-friendly and accessible web interface.
+- Apply software development principles in a collaborative academic project.
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## Technologies Used
 
-## Project Setup
+| Component | Technologies |
+|-----------|-------------|
+| Front-end | Vue.js, JavaScript, HTML, CSS |
+| Back-end | Laravel |
+| Database | MySQL |
+| Build Tool | Vite |
+| Version Control | Git, GitHub |
 
-```sh
+## My Contributions
+
+This project was developed collaboratively by a team of three students.
+
+My primary responsibilities included:
+
+- Developing the front-end of the application using Vue.js.
+- Designing and implementing user interfaces.
+- Developing reusable front-end components.
+- Integrating the front-end with Laravel back-end services.
+- Collaborating with team members to ensure integration between application components.
+- Testing and debugging front-end functionalities.
+
+## Repository Scope
+
+This repository contains the front-end implementation of the Scientific Events Management Platform.
+
+The Laravel back-end and MySQL database are separate components of the complete application.
+
+## Local Installation
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Clone the repository
+
+```bash
+git clone https://github.com/saidi-djoumana/scientific-events-platform.git
+cd scientific-events-platform
+```
+
+### Install dependencies
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+### Start the development server
 
-```sh
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+Full application functionality requires a running back-end service.
 
-```sh
-npm run build
-```
+## Academic Context
+
+- **Institution:** Abdelhamid Mehri University of Constantine 2
+- **Degree:** Bachelor's in Computer Science
+- **Specialization:** Information Technologies
+- **Module:** Web Application Development
+- **Project Type:** Collaborative Academic Project
+- **Team Size:** 3
