@@ -81,3 +81,13 @@ Full application functionality requires a running back-end service.
 - **Module:** Web Application Development
 - **Project Type:** Collaborative Academic Project
 - **Team Size:** 3
+
+
+## Video Demonstration
+
+The following video showcases the platform's user interfaces and main functionalities.
+
+[![Watch the project demonstration](https://img.youtube.com/vi/x7pV06u3G2E/hqdefault.jpg)](https://youtu.be/x7pV06u3G2E)
+
+▶ [Watch the full demonstration on YouTube](https://youtu.be/x7pV06u3G2E)
+
